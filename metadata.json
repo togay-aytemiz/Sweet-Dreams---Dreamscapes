@@ -1,0 +1,5 @@
+{
+  "name": "Newborn Dreamscapes AI",
+  "description": "An application for a newborn photographer that allows users to upload baby photos, choose a photography style from samples, and describe a concept to generate a unique, stylized portrait using AI.",
+  "requestFramePermissions": []
+}
